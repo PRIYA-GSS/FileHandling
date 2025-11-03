@@ -1,0 +1,14 @@
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\bin\Debug\net9.0\LibraryTask.exe
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\bin\Debug\net9.0\LibraryTask.deps.json
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\bin\Debug\net9.0\LibraryTask.runtimeconfig.json
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\bin\Debug\net9.0\LibraryTask.dll
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\bin\Debug\net9.0\LibraryTask.pdb
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.AssemblyInfoInputs.cache
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.AssemblyInfo.cs
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.csproj.CoreCompileInputs.cache
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.dll
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\refint\LibraryTask.dll
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.pdb
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\LibraryTask.genruntimeconfig.cache
+C:\Users\PhaniPriya\OneDrive\File Handling\LibraryTask\obj\Debug\net9.0\ref\LibraryTask.dll
